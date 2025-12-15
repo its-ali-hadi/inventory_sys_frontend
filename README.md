@@ -68,8 +68,8 @@ graph TD
     User[User / Client] <-->|HTTP Requests| Vue[Vue 3 Frontend]
     Vue <-->|JSON API| Express[Express Backend]
     Express <-->|Mongoose Models| DB[(MongoDB)]
-    Express -->|Generates| PDF[Reports (PDF)]
-    Express -->|Generates| PNG[Receipts (PNG)]
+    Express -->|Generates| PDF["Reports (PDF)"]
+    Express -->|Generates| PNG["Receipts (PNG)"]
 ```
 
 ---
